@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="soatni va minutini yani qoldigini topish"/>
+        <attribute name="authors" value="sarva"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 11:34:16 PM"/>
+        <attribute name="created" value="c2FydmE7TVNJOzIwMjYtMTItMTQ7MTE6MTc6MTIgUE07MjA0OQ=="/>
+        <attribute name="edited" value="c2FydmE7TVNJOzIwMjYtMTItMTQ7MTE6MzQ6MTYgUE07MTsyMTYw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="daqiqalar, minut, soat" type="Integer" array="False" size=""/>
+            <input variable="daqiqalar"/>
+            <assign variable="soat" expression="daqiqalar/60"/>
+            <assign variable="minut" expression="daqiqalar%60"/>
+        </body>
+    </function>
+</flowgorithm>

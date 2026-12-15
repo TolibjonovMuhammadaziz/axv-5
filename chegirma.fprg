@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="chegirma"/>
+        <attribute name="authors" value="sarva"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 11:17:07 PM"/>
+        <attribute name="created" value="c2FydmE7TVNJOzIwMjYtMTItMTQ7MTA6NDI6NDIgUE07MjA0OQ=="/>
+        <attribute name="edited" value="c2FydmE7TVNJOzIwMjYtMTItMTQ7MTE6MTc6MDcgUE07MTsyMTYx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="narx, nechta, hammasi, discount, tolemiz" type="Integer" array="False" size=""/>
+            <input variable="narx"/>
+            <input variable="nechta"/>
+            <assign variable="hammasi" expression="narx*nechta"/>
+            <assign variable="discount" expression="hammasi*15/100"/>
+            <assign variable="tolemiz" expression="hammasi-discount"/>
+        </body>
+    </function>
+</flowgorithm>

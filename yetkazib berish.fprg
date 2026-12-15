@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="yetkazib berish"/>
+        <attribute name="authors" value="sarva"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 11:51:37 PM"/>
+        <attribute name="created" value="c2FydmE7TVNJOzIwMjYtMTItMTQ7MTE6MzY6MDcgUE07MjA1NA=="/>
+        <attribute name="edited" value="c2FydmE7TVNJOzIwMjYtMTItMTQ7MTE6NTE6MzcgUE07MTsyMTYy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="summa, dostavka" type="Integer" array="False" size=""/>
+            <input variable="summa"/>
+            <if expression="summa&gt;=100000">
+                <then>
+                    <output expression="&quot;Dostavka tekin hurmatli mijoz&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Dostavka narxi&quot;" newline="True"/>
+                    <output expression="summa*10/100" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
